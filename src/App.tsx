@@ -15,7 +15,7 @@ import { BookOpen, GraduationCap, Home } from "lucide-react";
 import SubjectsList from "@/pages/subjects/list.tsx";
 import SubjectsCreate from "@/pages/subjects/create.tsx";
 import ClassesList from "@/pages/classes/list.tsx";
-import ClassesCreate from "./pages/classes/create.tsx";
+import ClassesCreate from "@/pages/classes/create.tsx";
 
 function App() {
     return (
@@ -66,7 +66,7 @@ function App() {
                                         <Route path="create" element={<SubjectsCreate/>}/>
                                     </Route>
                                     
-                                    <Route path="subjects">
+                                    <Route path="classes">
                                         <Route index element={<ClassesList/>}/>
                                         <Route path="create" element={<ClassesCreate/>}/>
                                     </Route>
