@@ -147,7 +147,7 @@ const ClassesCreate = () => {
                                                         url: field.value,
                                                         publicId: bannerPublicId ?? ''
                                                     } : null}
-                                                    onChange={(field: any, file: any) => setBannerImage(field, file)}
+                                                    onChange={(file: any) => setBannerImage(field, file)}
                                                 />
                                             </FormControl>
                                             <FormMessage/>

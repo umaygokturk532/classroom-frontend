@@ -36,21 +36,9 @@ export const classSchema = z.object({
     description: z
         .string({ error: "Description is required" })
         .min(5, "Description must be at least 5 characters"),
-    subjectId: z.coerce
-        .number({
-            error: (err) => err.input === undefined ?
-                "Subject is required" :
-                "Subject is required",
-        })
-        .min(1, "Subject is required"),
+    subjectId: z.coerce.number<number>({ error: "Subject is required" }).min(1, "Subject is required"),
     teacherId: z.string().min(1, "Teacher is required"),
-    capacity: z.coerce
-        .number({
-            error: (err) => err.input === undefined ?
-                "Capacity is required" :
-                "Capacity is required",
-        })
-        .min(1, "Capacity must be at least 1"),
+    capacity: z.coerce.number<number>({ error: "Capacity is required" }).min(1, "Capacity must be at least 1"),
     status: z.enum(["active", "inactive"]),
     bannerUrl: z
         .string({ error: "Class banner is required" })
