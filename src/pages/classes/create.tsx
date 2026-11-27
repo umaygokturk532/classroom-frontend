@@ -79,7 +79,7 @@ const ClassesCreate = () => {
         }
     };
     
-    // Fetch subjects list
+    // Fetch subjects list 2
     const { query: subjectsQuery } = useList<Subject>({
         resource: "subjects",
         pagination: {
